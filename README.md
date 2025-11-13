@@ -26,3 +26,18 @@ The **ARM** (_Advanced RISC Machines_) architecture is a family of **RISC** (_Re
 | **SIMD Extensions** | MIPS-3D, MDMX                                           | NEON, SVE, SVE2               |
 | **Power Consumption** | Generally higher                                        | Generally lower                 |
 | **Complexity** | Simpler instruction set and architecture               | More complex instruction set and architecture |
+
+##
+
+### My Awesome Lists
+You can access the my awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
+
+### Contributing
+
+[Contributions of any kind welcome, just follow the guidelines](contributing.md)!
+
+### Contributors
+
+[Thanks goes to these contributors](https://github.com/cybersecurity-dev/ARM-Embedded-Toolkit/graphs/contributors)!
+
+[🔼 Back to top](#arm-based-embedded-device-toolkit)
