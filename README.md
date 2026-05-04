@@ -1,6 +1,6 @@
 <div align="center">
 
-# **`ARM`** based Embedded Device Toolkit
+# **`AbEDT`** | ARM based Embedded Device Toolkit
 </div>
 
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
