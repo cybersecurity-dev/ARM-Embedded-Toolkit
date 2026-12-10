@@ -16,6 +16,61 @@ The **ARM** (_Advanced RISC Machines_) architecture is a family of **RISC** (_Re
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+timeline
+    title Evolution of the Arm Architecture
+
+    1983 : Acorn RISC Machine project
+         : Efficient 32-bit RISC design
+
+    1985 : ARM1
+         : First test silicon
+
+    1986 : ARM2
+         : First commercial deployment
+
+    1990 : Advanced RISC Machines
+         : Independent licensing company
+
+    1991 : ARMv3
+         : Full 32-bit address space
+
+    1995 : ARMv4T
+         : Thumb instruction set
+
+    1997 : ARMv5TE
+         : DSP enhancements
+
+    2001 : ARMv6
+         : Memory and multicore improvements
+
+    2004 : ARMv7
+         : A, R and M profiles
+
+    2005 : Cortex family
+         : Cortex-A, Cortex-R and Cortex-M
+
+    2011 : Armv8-A
+         : 64-bit AArch64
+         : Cryptography and virtualization
+
+    2011 : big.LITTLE
+         : Performance and efficiency cores
+
+    2017 : DynamIQ
+         : Flexible heterogeneous multicore
+
+    2018 : Neoverse
+         : Cloud and infrastructure processors
+
+    2021 : Armv9-A
+         : SVE2, security and AI improvements
+
+    2020s : Modern Arm
+          : Mobile, embedded, automotive, cloud and AI
+```
+
+
 | Feature             | MIPS (Microprocessor without Interlocked Pipeline Stages) | ARM (Advanced RISC Machines) |
 |----------------------|---------------------------------------------------------|-----------------------------|
 | **Instruction Set** | Primarily 32-bit fixed length, load-store architecture | Variable length (mostly 32-bit, with 16-bit Thumb) |
