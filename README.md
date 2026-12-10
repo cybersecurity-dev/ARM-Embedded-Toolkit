@@ -7,10 +7,11 @@
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
 
 The **ARM** (_Advanced RISC Machines_) architecture is a family of **RISC** (_Reduced Instruction Set Computing_) architectures for computer processors. Developed by Arm Holdings, it has become the most pervasive processor architecture globally, found in a vast range of devices from tiny sensors and wearables to smartphones, tablets, embedded systems, and increasingly, servers and even some laptops.
+
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
     &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
     &nbsp;
     <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
@@ -71,6 +72,11 @@ timeline
 ```
 
 
+## 📖 Contents
+- [My Awesome Lists](#my-awesome-lists)
+- [Contributing](#contributing)
+- [Contributors](#contributors)
+
 | Feature             | MIPS (Microprocessor without Interlocked Pipeline Stages) | ARM (Advanced RISC Machines) |
 |----------------------|---------------------------------------------------------|-----------------------------|
 | **Instruction Set** | Primarily 32-bit fixed length, load-store architecture | Variable length (mostly 32-bit, with 16-bit Thumb) |
@@ -99,4 +105,4 @@ You can access the my awesome lists [here](https://cyberthreatdefence.com/my_awe
 
 [Thanks goes to these contributors](https://github.com/cybersecurity-dev/ARM-Embedded-Toolkit/graphs/contributors)!
 
-[🔼 Back to top](#arm-based-embedded-device-toolkit)
+[🔼 Back to top](#abedt--arm-based-embedded-device-toolkit)
